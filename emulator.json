@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "sgemu",
+  "system": "sg1000",
+  "system_name": "SG-1000",
+  "about": "An SG-1000 and SC-3000 emulator in Rust, written from scratch.",
+  "source": "emuforge/sgemu",
+  "docs": "/sgemu/",
+  "media": "/sgemu-compatibility/"
+}
