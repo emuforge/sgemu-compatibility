@@ -1,3 +1,0 @@
-{"schema":2,"id":"2026-12-07-t002532-da67dd30a602-linux-x86_64","date":"2026-12-07","time":"00:25:32","emulator":"sgemu","commit":"da67dd30a602","host":{"os":"linux","arch":"x86_64","cpu":"AMD Ryzen 9 5950X 16-Core Processor","gpu":"not used"},"runs":[
-{"title":"monaco-gp","release":"japan-europe-australia-new-zealand-bea768b2","backend":"interpreter","method":"person","stage":"in-game","outcome":"running","seconds":38.9,"first_picture":2.0,"scenes":0,"vouched":"person","pictures":0}
-]}
